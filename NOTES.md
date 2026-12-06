@@ -33,6 +33,11 @@ Things I learned, decisions I made, and mistakes I hit while building this.
 - `BEGIN` & `COMMIT` for transactions, used for atomicity
 - `SELECT EXISTS (SELECT 1 FROM <table> WHERE ...)` is a simple existence check
 
+## Redis
+
+- `SET`, `GET`, `DECR`
+- `EVAL <script>`
+
 ## Concurrency
 
 <!-- M1 results go here: prediction vs. what actually happened, what -race reported -->
